@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @Slf4j
-@Tag(name = "PaymentController",description = "PaymentController")
+@Tag(name = "PaymentController",description = "This is PaymentController")
 public class PaymentController {
 
     @Autowired
