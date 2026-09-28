@@ -5,6 +5,8 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/SpringBootApp/pom.xml" />
+        <option value="$PROJECT_DIR$/projectbysts/pom.xml" />
+        <option value="$PROJECT_DIR$/feignClient/feignClient/pom.xml" />
       </list>
     </option>
   </component>
